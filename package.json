@@ -247,7 +247,7 @@
     "esbuild": "^0.25.12",
     "eslint": "^9.39.1",
     "eslint-config-love": "^133.0.0",
-    "fast-xml-parser": "^5.3.1",
+    "fast-xml-parser": "^5.5.7",
     "i18next-parser": "^9.3.0",
     "jpeg-js": "^0.4.4",
     "jszip": "^3.10.1",
