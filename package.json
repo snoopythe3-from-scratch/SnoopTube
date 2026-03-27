@@ -175,7 +175,7 @@
     "multer": "^2.0.2",
     "node-html-parser": "^7.0.1",
     "node-media-server": "^2.7.4",
-    "nodemailer": "^7.0.10",
+    "nodemailer": "^8.0.4",
     "opentelemetry-instrumentation-sequelize": "^0.41.0",
     "otpauth": "^9.4.1",
     "p-queue": "^9.0.0",
