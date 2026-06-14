@@ -244,7 +244,7 @@
     "chai-xml": "^0.4.1",
     "concurrently": "^9.2.1",
     "depcheck": "^1.4.7",
-    "esbuild": "^0.25.12",
+    "esbuild": "^0.28.1",
     "eslint": "^9.39.1",
     "eslint-config-love": "^133.0.0",
     "fast-xml-parser": "^5.3.1",
